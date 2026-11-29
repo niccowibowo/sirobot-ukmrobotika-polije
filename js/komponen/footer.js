@@ -97,7 +97,6 @@
 
   '<div class="footer-creator">' +
     '<span class="creator-label">Created by</span>' +
-    '<span class="creator-name">Team Sagittarius</span>' +
     '<img src="assets/images/logotim.svg" ' +
     'alt="Sagittarius Project" class="sagittarius-logo">' +
   '</div>' +
