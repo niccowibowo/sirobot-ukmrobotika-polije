@@ -1,120 +1,523 @@
-/* navbar.css : NAVBAR dipakai SEMUA halaman publik
-   HTML-nya dibuat oleh js/komponen/navbar.js 
-   Dimuat setelah css/base.css
-*/
 
-/* Header + Navbar */
+/* =========================================
+   SIROBOT - NAVBAR
+   Digunakan semua halaman publik
+   HTML dibuat oleh js/komponen/navbar.js
+   Dimuat setelah css/base.css
+   ========================================= */
+
+:root {
+  --sirobot-red: #ed3538;
+  --sirobot-red-soft: #fff0f0;
+  --sirobot-text: #24252b;
+  --sirobot-sidebar-width: 360px;
+
+  /* Fluent Motion */
+  --fluent-ease: cubic-bezier(.1, .9, .2, 1);
+  --fluent-duration: 450ms;
+}
+
+
+/* =========================================
+   1. HEADER + NAVBAR DESKTOP
+   ========================================= */
+
 body > header {
   position: sticky;
   top: 0;
   z-index: 1000;
+
   padding: 14px 16px 10px;
-  background: rgba(255, 255, 255, 0.6);
+
+  background: rgba(255, 255, 255, .6);
   backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
 }
+
 .navbar {
   max-width: 1100px;
   margin: 0 auto;
   padding: 10px 20px;
+
   background: #fff;
-  border: 1px solid rgba(0, 0, 0, 0.12);
+  border: 1px solid rgba(0, 0, 0, .12);
   border-radius: 18px;
-  box-shadow: 0 6px 20px rgba(20, 30, 60, 0.12);
+
+  box-shadow: 0 6px 20px rgba(20, 30, 60, .12);
+
   display: flex;
   align-items: center;
   justify-content: space-between;
   gap: 16px;
 }
+
+/* Logo */
 .logo {
   width: 120px;
   height: 44px;
   flex: none;
-  background: url("../assets/images/LogoSirobot.svg") center / contain no-repeat;
+
+  background: url("../assets/images/LogoSirobot.svg")
+    center / contain no-repeat;
 }
+
+/* Desktop Menu */
 .menu {
   display: flex;
   align-items: center;
   gap: 8px;
 }
+
 .menu a {
   display: block;
   padding: 8px 14px;
+
   font-size: 14px;
   font-weight: 500;
+
   border-radius: 8px;
-  transition: background 0.2s, color 0.2s;
+
+  transition:
+    background .2s ease,
+    color .2s ease;
 }
+
 .menu a:hover {
   background: var(--gray);
 }
+
 .menu a.active,
 .menu a[aria-current="page"] {
   background: var(--red-soft);
   color: var(--red);
 }
+
+/* Actions */
 .actions {
   display: flex;
   align-items: center;
   gap: 12px;
 }
 
-/* hamburger (tersembunyi di desktop) */
+
+/* =========================================
+   2. HAMBURGER BUTTON
+   ========================================= */
+
 .toggle {
   display: none;
+
   background: none;
   border: 0;
   cursor: pointer;
-  padding: 6px;
+
+  padding: 8px;
+
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  gap: 5px;
 }
+
 .toggle span {
   display: block;
+
   width: 24px;
   height: 3px;
-  margin: 5px 0;
+
+  margin: 0;
+
   background: var(--text);
   border-radius: 2px;
-  transition: transform 0.25s, opacity 0.25s;
+
+  transition:
+    transform 300ms var(--fluent-ease),
+    opacity 180ms ease;
 }
+
+/* Hamburger to X */
 .toggle.open span:nth-child(1) {
   transform: translateY(8px) rotate(45deg);
 }
+
 .toggle.open span:nth-child(2) {
   opacity: 0;
 }
+
 .toggle.open span:nth-child(3) {
   transform: translateY(-8px) rotate(-45deg);
 }
 
+
+/* =========================================
+   3. MOBILE SIDEBAR - RIGHT SIDE
+   ========================================= */
+
+/* Overlay / Acrylic */
+.mobile-sidebar-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 9998;
+
+  background: rgba(20, 24, 32, .48);
+
+  backdrop-filter: blur(0);
+  -webkit-backdrop-filter: blur(0);
+
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+
+  transition:
+    opacity 350ms var(--fluent-ease),
+    backdrop-filter 450ms var(--fluent-ease),
+    visibility 350ms;
+}
+
+.mobile-sidebar-overlay.active {
+  opacity: 1;
+  visibility: visible;
+  pointer-events: auto;
+
+  backdrop-filter: blur(5px);
+  -webkit-backdrop-filter: blur(5px);
+}
+
+
+/* =========================================
+   4. SIDEBAR PANEL
+   ========================================= */
+
+.mobile-sidebar {
+  position: fixed;
+  top: 0;
+  right: 0;
+  left: auto;
+
+  width: min(85%, var(--sirobot-sidebar-width));
+  height: 100vh;
+  height: 100dvh;
+
+  z-index: 9999;
+
+  display: flex;
+  flex-direction: column;
+
+  padding: 26px 22px;
+
+  background: rgba(255, 255, 255, .96);
+
+  backdrop-filter: blur(24px);
+  -webkit-backdrop-filter: blur(24px);
+
+  border-left: 1px solid rgba(255, 255, 255, .8);
+  border-radius: 24px 0 0 24px;
+
+  box-shadow:
+    -12px 0 35px rgba(0, 0, 0, .10),
+    -2px 0 8px rgba(0, 0, 0, .04);
+
+  /* Mulai dari luar layar kanan */
+  transform: translate3d(105%, 0, 0);
+
+  transition:
+    transform var(--fluent-duration) var(--fluent-ease);
+
+  will-change: transform;
+
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  -webkit-overflow-scrolling: touch;
+}
+
+/* Sidebar terbuka */
+.mobile-sidebar.active {
+  transform: translate3d(0, 0, 0);
+}
+
+
+/* =========================================
+   5. SIDEBAR HEADER
+   ========================================= */
+
+.mobile-sidebar-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  margin-bottom: 36px;
+
+  opacity: 0;
+  transform: translate3d(12px, 0, 0);
+
+  transition:
+    opacity 280ms var(--fluent-ease),
+    transform 400ms var(--fluent-ease);
+}
+
+.mobile-sidebar.active .mobile-sidebar-header {
+  opacity: 1;
+  transform: translate3d(0, 0, 0);
+
+  transition-delay: 100ms;
+}
+
+.mobile-sidebar-logo {
+  width: 20%;
+  height: auto;
+  object-fit: contain;
+  
+}
+
+/* Close button */
+.mobile-sidebar-close {
+  width: 44px;
+  height: 44px;
+  flex: none;
+
+  border: none;
+  border-radius: 10px;
+
+  background: transparent;
+  color: var(--sirobot-text);
+
+  font-size: 30px;
+  cursor: pointer;
+
+  display: grid;
+  place-items: center;
+
+  transition:
+    background 200ms ease,
+    color 200ms ease,
+    transform 300ms var(--fluent-ease);
+}
+
+.mobile-sidebar-close:hover {
+  background: rgba(0, 0, 0, .06);
+  color: var(--sirobot-red);
+  transform: rotate(90deg);
+}
+
+.mobile-sidebar-close:active {
+  transform: scale(.88);
+}
+
+
+/* =========================================
+   6. SIDEBAR NAVIGATION
+   ========================================= */
+
+.mobile-sidebar-nav {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+
+.mobile-sidebar-nav a {
+  display: flex;
+  align-items: center;
+
+  min-height: 48px;
+  padding: 12px 15px;
+
+  border-radius: 10px;
+
+  color: var(--sirobot-text);
+
+  font-size: 15px;
+  font-weight: 500;
+
+  text-decoration: none;
+
+  opacity: 0;
+  transform: translate3d(18px, 0, 0);
+
+  transition:
+    opacity 280ms var(--fluent-ease),
+    transform 380ms var(--fluent-ease),
+    background 200ms ease,
+    color 200ms ease;
+
+  transition-delay: 0ms;
+}
+
+/* Menu reveal */
+.mobile-sidebar.active .mobile-sidebar-nav a {
+  opacity: 1;
+  transform: translate3d(0, 0, 0);
+}
+
+/* Staggered animation */
+.mobile-sidebar.active .mobile-sidebar-nav a:nth-child(1) {
+  transition-delay: 130ms;
+}
+
+.mobile-sidebar.active .mobile-sidebar-nav a:nth-child(2) {
+  transition-delay: 175ms;
+}
+
+.mobile-sidebar.active .mobile-sidebar-nav a:nth-child(3) {
+  transition-delay: 220ms;
+}
+
+.mobile-sidebar.active .mobile-sidebar-nav a:nth-child(4) {
+  transition-delay: 265ms;
+}
+
+.mobile-sidebar.active .mobile-sidebar-nav a:nth-child(5) {
+  transition-delay: 310ms;
+}
+
+/* Hover */
+.mobile-sidebar-nav a:hover {
+  background: rgba(0, 0, 0, .055);
+  color: var(--sirobot-red);
+}
+
+/* Active */
+.mobile-sidebar-nav a.active,
+.mobile-sidebar-nav a[aria-current="page"] {
+  background: rgba(237, 53, 56, .09);
+  color: var(--sirobot-red);
+  font-weight: 600;
+}
+
+.mobile-sidebar-nav a.active:hover {
+  background: rgba(237, 53, 56, .14);
+}
+
+.mobile-sidebar-nav a:active {
+  transform: scale(.98);
+}
+
+
+/* =========================================
+   7. SIDEBAR FOOTER - JOIN US
+   ========================================= */
+
+.mobile-sidebar-footer {
+  margin-top: auto;
+  padding-top: 25px;
+
+  opacity: 0;
+  transform: translate3d(0, 14px, 0);
+
+  transition:
+    opacity 350ms var(--fluent-ease),
+    transform 400ms var(--fluent-ease);
+}
+
+.mobile-sidebar.active .mobile-sidebar-footer {
+  opacity: 1;
+  transform: translate3d(0, 0, 0);
+
+  transition-delay: 320ms;
+}
+
+.mobile-sidebar-join {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+
+  width: 100%;
+  min-height: 50px;
+
+  background: var(--sirobot-red);
+  color: #fff;
+
+  border-radius: 11px;
+
+  text-decoration: none;
+  font-size: 15px;
+  font-weight: 700;
+
+  box-shadow: 0 4px 12px rgba(237, 53, 56, .15);
+
+  transition:
+    background 200ms ease,
+    box-shadow 250ms ease,
+    transform 250ms var(--fluent-ease);
+}
+
+.mobile-sidebar-join:hover {
+  background: #d9272b;
+  box-shadow: 0 7px 18px rgba(237, 53, 56, .25);
+  transform: translateY(-2px);
+}
+
+.mobile-sidebar-join:active {
+  transform: scale(.97);
+}
+
+
+/* =========================================
+   8. BODY SCROLL LOCK
+   ========================================= */
+
+body.sidebar-open {
+  overflow: hidden;
+}
+
+
+/* =========================================
+   9. RESPONSIVE BREAKPOINT
+   ========================================= */
+
 @media (max-width: 900px) {
+
   body > header {
     padding: 10px 12px;
   }
+
   .navbar {
-    flex-wrap: wrap;
+    flex-wrap: nowrap;
   }
-  .toggle {
-    display: block;
+
+  /* Hilangkan menu desktop */
+  .navbar .menu,
+  .navbar .actions {
+    display: none !important;
   }
-  .menu,
-  .actions {
-    display: none;
-    width: 100%;
-  }
-  .menu {
-    flex-direction: column;
-    align-items: stretch;
-    gap: 4px;
-    padding-top: 8px;
-  }
-  .actions {
-    flex-direction: column;
-    align-items: stretch;
-  }
-  .actions .btn {
-    width: 100%;
-  }
-  .navbar.show .menu,
-  .navbar.show .actions {
+
+  /* Tampilkan hamburger */
+  .navbar .toggle {
     display: flex;
   }
+
+}
+
+@media (min-width: 901px) {
+
+  .navbar .toggle {
+    display: none !important;
+  }
+
+  .mobile-sidebar,
+  .mobile-sidebar-overlay {
+    display: none !important;
+  }
+
+}
+
+
+/* =========================================
+   10. ACCESSIBILITY
+   ========================================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+  .mobile-sidebar,
+  .mobile-sidebar-overlay,
+  .mobile-sidebar-header,
+  .mobile-sidebar-nav a,
+  .mobile-sidebar-footer,
+  .mobile-sidebar-close,
+  .mobile-sidebar-join,
+  .navbar .toggle span {
+    transition: none !important;
+    animation: none !important;
+  }
+
 }
