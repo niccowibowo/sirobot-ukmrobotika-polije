@@ -130,7 +130,7 @@ var BERITA = [
     "isi": [
       "Pada pertemuan kali ini, anggota baru UKM Robotika Polije mendapat materi dasar tentang dunia robotika, dilanjutkan dengan praktik langsung agar ilmu yang diperoleh bisa langsung diterapkan.",
     ]
-  }
+  },
 ];
 
 /* id berita yang jadi 'Sorotan utama' di halaman Berita */
@@ -139,20 +139,20 @@ var SOROTAN_ID = 'penyambutan-calon';
 var MODUL = [
   {
     "id": "minggu-1-arduino-uno",
-    "judul": "Modul Pembelajaran minggu 1",
+    "judul": "MODUL PEMBELAJARAN Diklat UKM Robotika",
     "level": "Pemula",
     "kategori": "Mikrokontroler",
     "topik": "Arduino Uno",
-    "deskripsi": "Dasar pemasangan board, pin digital, dan koding pertama.",
+    "deskripsi": "Pengenalan Komponen Robotika",
     "ukuran": "167 KB",
     "tanggal": "3 Januari 2026",
     "tahun": 2026,
-    "gambar": "assets/images/Screenshot 2026-11-24 214733.png",
-    "pdf": "assets/modul/1790617388_C_E41261032_Moch_Farhan_Aisy.pdf"
+    "gambar": "assets/images/modul/Modul 1.png",
+    "pdf": "assets/modul/Modul 1.pdf"
   },
   {
     "id": "minggu-2-esp32",
-    "judul": "Modul Pembelajaran minggu 2",
+    "judul": "Modul Apa Itu Mikrokontroler?",
     "level": "Pemula",
     "kategori": "Mikrokontroler",
     "topik": "ESP-32",
@@ -160,8 +160,8 @@ var MODUL = [
     "ukuran": "167 KB",
     "tanggal": "4 Januari 2026",
     "tahun": 2025,
-    "gambar": "assets/images/Screenshot 2026-11-24 214733.png",
-    "pdf": "assets/modul/C_E41261032_Moch_Farhan_Aisy _js.pdf"
+    "gambar": "assets/images/modul/Modul 2.png",
+    "pdf": "assets/modul/Modul 2.pdf"
   },
   {
     "id": "minggu-3-sensor-aktuator",
@@ -173,85 +173,7 @@ var MODUL = [
     "ukuran": "2,3 MB",
     "tanggal": "5 Januari 2026",
     "tahun": 2026,
-    "gambar": "assets/images/gambar-kartu-berita.svg",
-    "pdf": "assets/modul/minggu-3.pdf"
+    "gambar": "assets/images/modul/Modul 3.png",
+    "pdf": "assets/modul/Modul 3.pdf"
   },
-  {
-    "id": "minggu-4-line-follower",
-    "judul": "Modul Pembelajaran minggu 4",
-    "level": "Menengah",
-    "kategori": "Robotika",
-    "topik": "Line Follower",
-    "deskripsi": "Merancang robot pengikut garis dengan kontrol PID.",
-    "ukuran": "2,4 MB",
-    "tanggal": "6 Januari 2026",
-    "tahun": 2026,
-    "gambar": "assets/images/gambar-kartu-berita.svg",
-    "pdf": "assets/modul/minggu-4.pdf"
-  },
-  {
-    "id": "minggu-5-robot-soccer",
-    "judul": "Modul Pembelajaran minggu 5",
-    "level": "Menengah",
-    "kategori": "Robotika",
-    "topik": "Robot Soccer",
-    "deskripsi": "Strategi dan kontrol robot untuk lomba sepak bola robot.",
-    "ukuran": "2,5 MB",
-    "tanggal": "7 Januari 2026",
-    "tahun": 2026,
-    "gambar": "assets/images/gambar-kartu-berita.svg",
-    "pdf": "assets/modul/minggu-5.pdf"
-  },
-  {
-    "id": "minggu-6-plc-dasar",
-    "judul": "Modul Pembelajaran minggu 6",
-    "level": "Menengah",
-    "kategori": "Otomasi Industri",
-    "topik": "PLC Dasar",
-    "deskripsi": "Pengantar Programmable Logic Controller untuk lomba vokasi.",
-    "ukuran": "2,6 MB",
-    "tanggal": "8 Januari 2026",
-    "tahun": 2026,
-    "gambar": "assets/images/gambar-kartu-berita.svg",
-    "pdf": "assets/modul/minggu-6.pdf"
-  },
-  {
-    "id": "minggu-7-raspberry-pi",
-    "judul": "Modul Pembelajaran minggu 7",
-    "level": "Lanjutan",
-    "kategori": "Komputer Mini",
-    "topik": "Raspberry Pi",
-    "deskripsi": "Pengolahan data dan komunikasi antar perangkat.",
-    "ukuran": "2,7 MB",
-    "tanggal": "9 Januari 2026",
-    "tahun": 2026,
-    "gambar": "assets/images/gambar-kartu-berita.svg",
-    "pdf": "assets/modul/minggu-7.pdf"
-  },
-  {
-    "id": "minggu-8-computer-vision",
-    "judul": "Modul Pembelajaran minggu 8",
-    "level": "Lanjutan",
-    "kategori": "AI & Vision",
-    "topik": "Computer Vision",
-    "deskripsi": "Deteksi objek sederhana dengan kamera.",
-    "ukuran": "2,8 MB",
-    "tanggal": "10 Januari 2026",
-    "tahun": 2026,
-    "gambar": "assets/images/gambar-kartu-berita.svg",
-    "pdf": "assets/modul/minggu-8.pdf"
-  },
-  {
-    "id": "minggu-9-jetson-nano",
-    "judul": "Modul Pembelajaran minggu 9",
-    "level": "Lanjutan",
-    "kategori": "AI & Vision",
-    "topik": "Jetson Nano",
-    "deskripsi": "Menjalankan model AI pada robot dengan Jetson Nano.",
-    "ukuran": "2,9 MB",
-    "tanggal": "11 Januari 2026",
-    "tahun": 2026,
-    "gambar": "assets/images/gambar-kartu-berita.svg",
-    "pdf": "assets/modul/minggu-9.pdf"
-  }
 ];

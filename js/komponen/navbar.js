@@ -80,7 +80,7 @@
   sidebar.innerHTML =
     '<div class="mobile-sidebar-header">' +
 
-      '<img src="assets/images/LogoSB.svg" ' +
+      '<img src="assets/images/LogoSBNtl.svg" ' +
         'alt="SIROBOT" class="mobile-sidebar-logo">' +
 
       '<button class="mobile-sidebar-close" type="button" ' +
