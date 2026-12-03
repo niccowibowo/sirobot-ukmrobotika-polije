@@ -1,7 +1,8 @@
-/*   prestasi.js : halaman GALERI PRESTASI
+/* =====================================================
+   prestasi.js : halaman GALERI PRESTASI
    Kartu dibuat dari js/data.js (item bertipe 'prestasi'), jadi selalu sinkron dengan halaman detail.
    Filter tingkat (Semua/Nasional/Regional/Internal) tanpa memuat ulang halaman
-  */
+   ===================================================== */
 (function () {
   'use strict';
   var seksi = document.querySelector('.prestasi-daftar');

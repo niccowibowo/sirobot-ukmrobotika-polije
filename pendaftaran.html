@@ -11,6 +11,7 @@
     <link rel="stylesheet" href="css/navbar.css">
     <link rel="stylesheet" href="css/footer.css">
     <link rel="stylesheet" href="css/pendaftaran.css">
+    <link rel="stylesheet" href="css/validasi.css">
     <link rel="stylesheet" href="css/cursor.css">
     <script src="js/komponen/cursor.js" defer></script>
     <link rel="icon" type="image/png" href="assets/images/LogoSB.svg">
@@ -40,16 +41,16 @@
                 <h2>Formulir Pendaftaran</h2>
                 <p class="form-desc">Lengkapi data diri di bawah ini dengan benar untuk mendaftar sebagai calon anggota baru.</p>
 
-                <form action="#" method="POST" class="form-pendaftaran" id="formPendaftaran">
+                <form action="#" method="POST" class="form-pendaftaran" id="formPendaftaran" novalidate>
                     <div class="form-grid">
                         <div class="form-group">
                             <label for="nama">Nama Lengkap</label>
-                            <input type="text" id="nama" name="nama" placeholder="Masukkan nama lengkap sesuai KTM" required>
+                            <input type="text" id="nama" name="nama" placeholder="Masukkan nama lengkap sesuai KTM" autocomplete="name" required>
                         </div>
 
                         <div class="form-group">
                             <label for="nim">NIM</label>
-                            <input type="text" id="nim" name="nim" placeholder="Contoh: E4125xxxx" required>
+                            <input type="text" id="nim" name="nim" placeholder="Contoh: E41251234" autocomplete="off" autocapitalize="characters" required>
                         </div>
 
                         <div class="form-group">
@@ -59,7 +60,7 @@
 
                         <div class="form-group">
                             <label for="whatsapp">No. WhatsApp</label>
-                            <input type="tel" id="whatsapp" name="whatsapp" placeholder="Contoh: 081234567890" required>
+                            <input type="tel" id="whatsapp" name="whatsapp" placeholder="Contoh: 081234567890" inputmode="tel" autocomplete="tel" required>
                         </div>
                     </div>
 
@@ -102,5 +103,6 @@
     <script src="js/komponen/navbar.js"></script>
     <script src="js/komponen/footer.js"></script>
     <script src="js/script.js"></script>
+    <script src="js/pendaftaran.js"></script>
 </body>
 </html>

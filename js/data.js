@@ -69,23 +69,6 @@ var BERITA = [
     ]
   },
   {
-    "id": "pergantian-pengurus",
-    "tipe": "organisasi",
-    "kategori": "Organisasi",
-    "judul": "Pergantian Pengurus UKM Robotika",
-    "penyelenggara": "Pengurus UKM",
-    "peringkat": "",
-    "tahun": "2026",
-    "tanggal": "8 Januari 2026",
-    "gambar": "assets/images/gambar-kartu-berita.svg",
-    "caption": "Serah terima pengurus",
-    "isi": [
-      "[CONTOH - ganti] Pergantian Pengurus UKM Robotika diselenggarakan oleh Pengurus UKM. Paragraf ini berisi ringkasan: apa, kapan, dan di mana acara berlangsung.",
-      "[CONTOH - ganti] Peran tim UKM Robotika IR64 POLIJE dan hasil yang dicapai pada kegiatan ini.",
-      "[CONTOH - ganti] Penutup dan rencana kegiatan berikutnya."
-    ]
-  },
-  {
     "id": "kunjungan-industri",
     "tipe": "kegiatan",
     "kategori": "Kegiatan",
@@ -115,78 +98,6 @@ var BERITA = [
       "Satu langkah lebih dekat menuju podium juara! 🏆Keluarga besar UKM Robotika IR64 mengucapkan selamat atas pencapaian luar biasa Tim Al-Jazari yang berhasil melaju ke Babak Final Kontes Robot Abu Indonesia (KRAI) Nasional. ​Apresiasi setinggi-tingginya untuk seluruh anggota tim dan dosen pembimbing yang telah berjuang hingga titik ini. Semoga di babak final nanti, Tim Al-Jazari diberikan kelancaran, kemudahan, dan hasil yang terbaik untuk mengharumkan nama kita bersama.",
     ],
     "tingkat": "nasional"
-  },
-  {
-    "id": "juara-internal-robotik",
-    "tipe": "prestasi",
-    "kategori": "Prestasi",
-    "judul": "Juara Lomba Robot Internal Polije",
-    "penyelenggara": "Polije",
-    "peringkat": "Juara 1",
-    "tahun": 2025,
-    "tanggal": "20 September 2025",
-    "gambar": "assets/images/gambar-kartu-berita.svg",
-    "caption": "Lomba robot internal kampus",
-    "isi": [
-      "[CONTOH - ganti] Juara Lomba Robot Internal Polije diselenggarakan oleh Polije. Paragraf ini berisi ringkasan: apa, kapan, dan di mana acara berlangsung.",
-      "[CONTOH - ganti] Peran tim UKM Robotika IR64 POLIJE dan hasil yang dicapai pada kegiatan ini.",
-      "[CONTOH - ganti] Penutup dan rencana kegiatan berikutnya."
-    ],
-    "tingkat": "internal"
-  },
-  {
-    "id": "juara-krai-nasional",
-    "tipe": "prestasi",
-    "kategori": "Prestasi",
-    "judul": "Finalis Kontes Robot Indonesia",
-    "penyelenggara": "Kemdikbud",
-    "peringkat": "Finalis",
-    "tahun": 2025,
-    "tanggal": "10 Agustus 2025",
-    "gambar": "assets/images/gambar-kartu-berita.svg",
-    "caption": "Tim di Kontes Robot Indonesia",
-    "isi": [
-      "[CONTOH - ganti] Finalis Kontes Robot Indonesia diselenggarakan oleh Kemdikbud. Paragraf ini berisi ringkasan: apa, kapan, dan di mana acara berlangsung.",
-      "[CONTOH - ganti] Peran tim UKM Robotika IR64 POLIJE dan hasil yang dicapai pada kegiatan ini.",
-      "[CONTOH - ganti] Penutup dan rencana kegiatan berikutnya."
-    ],
-    "tingkat": "nasional"
-  },
-  {
-    "id": "juara-iot-nasional",
-    "tipe": "prestasi",
-    "kategori": "Prestasi",
-    "judul": "Juara 3 Lomba IoT Nasional",
-    "penyelenggara": "Vokasi Nasional",
-    "peringkat": "Juara 3",
-    "tahun": 2024,
-    "tanggal": "2 Juni 2024",
-    "gambar": "assets/images/gambar-kartu-berita.svg",
-    "caption": "Tim pada lomba IoT nasional",
-    "isi": [
-      "[CONTOH - ganti] Juara 3 Lomba IoT Nasional diselenggarakan oleh Vokasi Nasional. Paragraf ini berisi ringkasan: apa, kapan, dan di mana acara berlangsung.",
-      "[CONTOH - ganti] Peran tim UKM Robotika IR64 POLIJE dan hasil yang dicapai pada kegiatan ini.",
-      "[CONTOH - ganti] Penutup dan rencana kegiatan berikutnya."
-    ],
-    "tingkat": "nasional"
-  },
-  {
-    "id": "juara-line-tracer-regional",
-    "tipe": "prestasi",
-    "kategori": "Prestasi",
-    "judul": "Juara Line Tracer Regional",
-    "penyelenggara": "Regional Jawa",
-    "peringkat": "Juara 1",
-    "tahun": 2024,
-    "tanggal": "15 April 2024",
-    "gambar": "assets/images/gambar-kartu-berita.svg",
-    "caption": "Tim pada lomba line tracer",
-    "isi": [
-      "[CONTOH - ganti] Juara Line Tracer Regional diselenggarakan oleh Regional Jawa. Paragraf ini berisi ringkasan: apa, kapan, dan di mana acara berlangsung.",
-      "[CONTOH - ganti] Peran tim UKM Robotika IR64 POLIJE dan hasil yang dicapai pada kegiatan ini.",
-      "[CONTOH - ganti] Penutup dan rencana kegiatan berikutnya."
-    ],
-    "tingkat": "regional"
   },
   {
     "id": "persiapan-krai-2026",
@@ -219,42 +130,6 @@ var BERITA = [
     "isi": [
       "Pada pertemuan kali ini, anggota baru UKM Robotika Polije mendapat materi dasar tentang dunia robotika, dilanjutkan dengan praktik langsung agar ilmu yang diperoleh bisa langsung diterapkan.",
     ]
-  },
-  {
-    "id": "riset-lanjutan-pasca-diklat",
-    "tipe": "kegiatan",
-    "kategori": "Kegiatan",
-    "judul": "Riset Lanjutan Pasca-Diklat",
-    "penyelenggara": "Biro Riset",
-    "peringkat": "",
-    "tahun": "2026",
-    "tanggal": "10 Agustus 2026",
-    "gambar": "assets/images/gambar-kartu-berita.svg",
-    "caption": "Anggota diarahkan ke biro riset.",
-    "ringkas": "Anggota diarahkan ke biro riset.",
-    "isi": [
-      "[CONTOH - ganti] Riset Lanjutan Pasca-Diklat: Anggota diarahkan ke biro riset. Paragraf ini berisi ringkasan apa, kapan, dan di mana kegiatan berlangsung.",
-      "[CONTOH - ganti] Peran tim UKM Robotika IR64 POLIJE dan hasil yang dicapai.",
-      "[CONTOH - ganti] Penutup dan rencana kegiatan berikutnya."
-    ]
-  },
-  {
-    "id": "modul-diklat-angkatan-baru",
-    "tipe": "kegiatan",
-    "kategori": "Kegiatan",
-    "judul": "Modul Diklat untuk Angkatan Baru",
-    "penyelenggara": "Modul",
-    "peringkat": "",
-    "tahun": "2026",
-    "tanggal": "1 Agustus 2026",
-    "gambar": "assets/images/gambar-kartu-berita.svg",
-    "caption": "Referensi belajar untuk tahun depan.",
-    "ringkas": "Referensi belajar untuk tahun depan.",
-    "isi": [
-      "[CONTOH - ganti] Modul Diklat untuk Angkatan Baru: Referensi belajar untuk tahun depan. Paragraf ini berisi ringkasan apa, kapan, dan di mana kegiatan berlangsung.",
-      "[CONTOH - ganti] Peran tim UKM Robotika IR64 POLIJE dan hasil yang dicapai.",
-      "[CONTOH - ganti] Penutup dan rencana kegiatan berikutnya."
-    ]
   }
 ];
 
@@ -286,7 +161,7 @@ var MODUL = [
     "tanggal": "4 Januari 2026",
     "tahun": 2025,
     "gambar": "assets/images/Screenshot 2026-11-24 214733.png",
-    "pdf": "assets/modul/minggu-2.pdf"
+    "pdf": "assets/modul/C_E41261032_Moch_Farhan_Aisy _js.pdf"
   },
   {
     "id": "minggu-3-sensor-aktuator",

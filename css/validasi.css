@@ -1,0 +1,24 @@
+/* validasi.css : tampilan error / benar pada formulir pendaftaran. Muat setelah css/pendaftaran.css */
+.form-pendaftaran .form-group input[aria-invalid="true"],
+.form-pendaftaran .form-group textarea[aria-invalid="true"] {
+    border-color: #e53935; background: #fff7f7;
+}
+.form-pendaftaran .form-group input[aria-invalid="true"]:focus,
+.form-pendaftaran .form-group textarea[aria-invalid="true"]:focus {
+    outline: 2px solid rgba(229, 57, 53, .35); outline-offset: 1px;
+}
+.form-pendaftaran .form-group.valid input,
+.form-pendaftaran .form-group.valid textarea { border-color: #2e9e5b; }
+
+.form-pendaftaran .pesan-error {
+    display: flex; align-items: flex-start; gap: 8px; margin-top: 6px;
+    color: #c62828; font-size: 13px; font-weight: 500; line-height: 1.4;
+    animation: pesan-masuk .2s ease-out;
+}
+.form-pendaftaran .pesan-error[hidden] { display: none; }
+.form-pendaftaran .pesan-error::before {
+    content: "!"; flex: none; width: 16px; height: 16px; margin-top: 1px; border-radius: 50%;
+    display: grid; place-items: center; background: #e53935; color: #fff; font-size: 11px; font-weight: 800;
+}
+@keyframes pesan-masuk { from { opacity: 0; transform: translateY(-4px); } to { opacity: 1; transform: none; } }
+@media (prefers-reduced-motion: reduce) { .form-pendaftaran .pesan-error { animation: none; } }
