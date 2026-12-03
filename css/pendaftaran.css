@@ -6,7 +6,7 @@
     box-sizing: border-box;
 }
 
-.syarat h2, .form-section h2, .kontak h2 {
+.syarat h2, .kontak h2 {
     font-size: 28px;
     color: var(--navy);
     margin-bottom: 24px;
@@ -44,8 +44,8 @@
     font-weight: 800;
 }
 
-/* FORMULIR PENDAFTARAN */
-.form-section {
+/* PENDAFTARAN LEWAT GOOGLE FORM */
+.daftar-cta {
     width: 100%;
     background: var(--bg-soft);
     padding-block: 64px;
@@ -53,93 +53,71 @@
     box-sizing: border-box;
 }
 
-.form-container h2 {
-    margin-bottom: 8px;
-}
-
-.form-desc {
-    color: var(--muted);
-    margin-bottom: 28px;
-    font-size: 15px;
-}
-
-.form-pendaftaran {
+.daftar-kartu {
+    display: grid;
+    grid-template-columns: 1.15fr .85fr;
     background: #fff;
-    padding: 32px;
-    border-radius: var(--radius, 16px);
+    border-radius: 24px;
     box-shadow: var(--shadow);
-    display: grid;
-    gap: 20px;
+    overflow: hidden;
 }
 
-.form-grid {
-    display: grid;
-    grid-template-columns: repeat(2, 1fr);
-    gap: 20px;
+/* kiri: ajakan + tombol */
+.daftar-info { padding: 48px 52px; display: flex; flex-direction: column; align-items: flex-start; gap: 16px; }
+.daftar-label {
+    display: inline-flex; align-items: center; gap: 8px;
+    background: var(--red-soft); color: var(--red);
+    font-size: 12px; font-weight: 700; letter-spacing: .4px; text-transform: uppercase;
+    padding: 6px 14px; border-radius: 999px;
+}
+.daftar-label::before { content: ""; width: 8px; height: 8px; border-radius: 50%; background: var(--red); }
+.daftar-info h2 { font-size: 32px; font-weight: 800; color: var(--ink); line-height: 1.2; margin: 0; }
+.daftar-info > p { color: var(--muted); font-size: 16px; line-height: 1.7; margin: 0; }
+
+.siapkan { display: grid; gap: 10px; margin: 4px 0 8px; }
+.siapkan li { display: flex; align-items: center; gap: 12px; font-weight: 600; font-size: 15px; color: var(--navy); }
+.siapkan li::before {
+    content: "\2713"; flex: none; width: 22px; height: 22px; display: grid; place-items: center;
+    border-radius: 50%; background: var(--red-soft); color: var(--red); font-size: 12px; font-weight: 800;
 }
 
-.form-group {
-    display: flex;
-    flex-direction: column;
-    gap: 8px;
+.btn-daftar {
+    display: inline-flex; align-items: center; justify-content: center; gap: 10px;
+    background: var(--red); color: #fff; font-weight: 700; font-size: 16px;
+    padding: 16px 30px; border-radius: 14px;
+    box-shadow: 0 10px 24px rgba(229, 57, 53, .3);
+    transition: transform .2s ease, box-shadow .2s ease;
 }
+.btn-daftar svg { width: 20px; height: 20px; fill: none; stroke: currentColor; stroke-width: 2.2; stroke-linecap: round; stroke-linejoin: round; transition: transform .2s ease; }
+.btn-daftar:hover { transform: translateY(-3px); box-shadow: 0 14px 30px rgba(229, 57, 53, .42); }
+.btn-daftar:hover svg { transform: translateX(4px); }
+.daftar-catatan { font-size: 13px !important; color: #6b7280 !important; margin-top: -4px !important; }
 
-.form-group label {
-    font-size: 14px;
-    font-weight: 700;
-    color: var(--navy);
+/* kanan: alur pendaftaran */
+.langkah-panel {
+    position: relative; overflow: hidden; color: #fff;
+    background: linear-gradient(160deg, var(--red) 0%, #b71c1c 100%);
+    padding: 48px 44px; display: flex; flex-direction: column; justify-content: center; gap: 28px;
 }
+.langkah-panel::before, .langkah-panel::after {
+    content: ""; position: absolute; border-radius: 50%; background: #fff; opacity: .08; pointer-events: none;
+}
+.langkah-panel::before { width: 260px; height: 260px; right: -90px; top: -90px; }
+.langkah-panel::after { width: 180px; height: 180px; left: -70px; bottom: -70px; }
+.langkah-panel > * { position: relative; z-index: 1; }
+.langkah-panel h3 { color: #fff; font-size: 22px; font-weight: 800; margin: 0; }
 
-.form-group input,
-.form-group textarea {
-    width: 100%;
-    padding: 12px 16px;
-    border: 1.5px solid #e2e8f0;
-    border-radius: 12px;
-    font-family: inherit;
-    font-size: 14px;
-    color: var(--navy);
-    background: #f8fafc;
-    transition: border-color 0.2s, background-color 0.2s, box-shadow 0.2s;
-    box-sizing: border-box;
+.langkah { display: grid; gap: 24px; counter-reset: langkah; }
+.langkah li { position: relative; display: flex; align-items: flex-start; gap: 16px; counter-increment: langkah; }
+.langkah li::before {
+    content: counter(langkah); flex: none; width: 36px; height: 36px; display: grid; place-items: center;
+    border-radius: 50%; background: #fff; color: var(--red); font-weight: 800; font-size: 15px;
 }
-
-.form-group input:focus,
-.form-group textarea:focus {
-    outline: none;
-    border-color: var(--red);
-    background: #fff;
-    box-shadow: 0 0 0 3px rgba(220, 38, 38, 0.12);
+.langkah li:not(:last-child)::after {
+    content: ""; position: absolute; left: 17px; top: 40px; bottom: -22px; width: 2px; background: rgba(255, 255, 255, .35);
 }
-
-.form-group textarea {
-    resize: vertical;
-    min-height: 110px;
-}
-
-.form-action {
-    display: flex;
-    justify-content: flex-end;
-    margin-top: 4px;
-}
-
-.btn-submit {
-    background: var(--red);
-    color: #fff;
-    border: none;
-    padding: 14px 28px;
-    border-radius: 12px;
-    font-family: inherit;
-    font-size: 15px;
-    font-weight: 700;
-    cursor: pointer;
-    transition: transform 0.15s, opacity 0.2s;
-}
-
-.btn-submit:hover {
-    opacity: 0.92;
-    transform: translateY(-1px);
-}
+.langkah strong { display: block; font-size: 15px; margin-bottom: 2px; }
+.langkah span { display: block; font-size: 13px; line-height: 1.5; opacity: .9; }
 
 /* KONTAK */
 .kontak address {
@@ -188,26 +166,24 @@
 
 /* RESPONSIVE */
 @media (max-width: 768px) {
-    .form-grid {
-        grid-template-columns: 1fr;
-    }
-    .form-pendaftaran {
-        padding: 24px 20px;
-    }
-    .btn-submit {
-        width: 100%;
-    }
+    .daftar-kartu { grid-template-columns: 1fr; }
+    .daftar-info { padding: 32px 24px; }
+    .daftar-info h2 { font-size: 26px; }
+    .daftar-aksi { align-self: stretch; }
+    .btn-daftar { width: 100%; }
+    .langkah-panel { padding: 36px 24px; }
 }
 
 @media (max-width: 480px) {
     .syarat, .kontak {
         padding-inline: 16px;
     }
-    .form-section {
-        padding-block: 48px;
-        padding-inline: 16px;
-    }
-    .syarat h2, .form-section h2, .kontak h2 {
+    .daftar-cta { padding-block: 48px; padding-inline: 16px; }
+    .syarat h2, .kontak h2 {
         font-size: 24px;
     }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .btn-daftar, .btn-daftar svg { transition: none; }
 }

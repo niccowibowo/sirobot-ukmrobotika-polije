@@ -7,8 +7,16 @@
   if (typeof BERITA === 'undefined') return;
   var BATAS = 6;   // jumlah kartu yang tampil di Beranda
 
-  var stat = document.getElementById('stat-berita');
+var stat = document.getElementById('stat-berita');
   if (stat) stat.textContent = BERITA.length + '+';
+
+  var statPrestasi = document.getElementById('stat-prestasi');
+  if (statPrestasi) {
+    var totalPrestasi = BERITA.filter(function (b) {
+      return b.tipe === 'prestasi' || b.kategori === 'Prestasi';
+    }).length;
+    statPrestasi.textContent = totalPrestasi + '+';
+  }
 
   var wadah = document.querySelector('.kabar');
   if (!wadah) return;

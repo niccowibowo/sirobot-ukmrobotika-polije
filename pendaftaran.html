@@ -11,7 +11,6 @@
     <link rel="stylesheet" href="css/navbar.css">
     <link rel="stylesheet" href="css/footer.css">
     <link rel="stylesheet" href="css/pendaftaran.css">
-    <link rel="stylesheet" href="css/validasi.css">
     <link rel="stylesheet" href="css/cursor.css">
     <script src="js/komponen/cursor.js" defer></script>
     <link rel="icon" type="image/png" href="assets/images/LogoSB.svg">
@@ -35,44 +34,38 @@
             </ul>
         </section>
 
-<!-- FORMULIR PENDAFTARAN (Gantikan hanya bagian <section class="alur">...</section> dengan ini) -->
-        <section class="form-section" id="daftar">
-            <div class="form-container">
-                <h2>Formulir Pendaftaran</h2>
-                <p class="form-desc">Lengkapi data diri di bawah ini dengan benar untuk mendaftar sebagai calon anggota baru.</p>
-
-                <form action="#" method="POST" class="form-pendaftaran" id="formPendaftaran" novalidate>
-                    <div class="form-grid">
-                        <div class="form-group">
-                            <label for="nama">Nama Lengkap</label>
-                            <input type="text" id="nama" name="nama" placeholder="Masukkan nama lengkap sesuai KTM" autocomplete="name" required>
-                        </div>
-
-                        <div class="form-group">
-                            <label for="nim">NIM</label>
-                            <input type="text" id="nim" name="nim" placeholder="Contoh: E41251234" autocomplete="off" autocapitalize="characters" required>
-                        </div>
-
-                        <div class="form-group">
-                            <label for="prodi">Program Studi</label>
-                            <input type="text" id="prodi" name="prodi" placeholder="Contoh: Teknik Informatika / Teknik Komputer" required>
-                        </div>
-
-                        <div class="form-group">
-                            <label for="whatsapp">No. WhatsApp</label>
-                            <input type="tel" id="whatsapp" name="whatsapp" placeholder="Contoh: 081234567890" inputmode="tel" autocomplete="tel" required>
-                        </div>
-                    </div>
-
-                    <div class="form-group">
-                        <label for="alasan">Alasan Bergabung</label>
-                        <textarea id="alasan" name="alasan" rows="4" placeholder="Ceritakan minatmu di bidang robotika dan alasan ingin bergabung dengan IR64 POLIJE..." required></textarea>
-                    </div>
-
-                    <div class="form-action">
-                        <button type="submit" class="btn-submit">Kirim Pendaftaran &rarr;</button>
-                    </div>
-                </form>
+<!-- PENDAFTARAN: lewat Google Form (ganti href tombol dengan link formulir Anda) -->
+        <section class="daftar-cta" id="daftar">
+            <div class="daftar-kartu">
+                <div class="daftar-info">
+                    <span class="daftar-label">Pendaftaran anggota baru</span>
+                    <h2>Daftar jadi anggota IR64 POLIJE</h2>
+                    <p>Pendaftaran dilakukan lewat Google Form. Siapkan data berikut sebelum mengisi:</p>
+                    <ul class="siapkan">
+                        <li>Nama lengkap sesuai KTM</li>
+                        <li>NIM</li>
+                        <li>Program studi</li>
+                        <li>No. WhatsApp aktif</li>
+                        <li>Alasan bergabung</li>
+                    </ul>
+                    <p class="daftar-aksi">
+                        <!-- dengan link Google Form -->
+                        <a href="https://docs.google.com/forms/d/e/1FAIpQLSctXTAThLHUwM3hzFxpHp908sRK5aXB1XNTvqaEmditJHonLg/viewform?usp=publish-editor" class="btn-daftar" target="_blank" rel="noopener">
+                            Isi Formulir Pendaftaran
+                            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+                        </a>
+                    </p>
+                    <p class="daftar-catatan">Formulir terbuka di tab baru.</p>
+                </div>
+                <div class="langkah-panel">
+                    <h3>Alur pendaftaran</h3>
+                    <ol class="langkah">
+                        <li><div><strong>Klik tombol pendaftaran</strong><span>Formulir Google Form terbuka di tab baru.</span></div></li>
+                        <li><div><strong>Isi data diri</strong><span>Lengkapi semua kolom dengan benar.</span></div></li>
+                        <li><div><strong>Kirim formulir</strong><span>Pastikan nomor WhatsApp aktif.</span></div></li>
+                        <li><div><strong>Tunggu konfirmasi</strong><span>Tunggu Informasi Lebih Lanjut dari pengurus.</span></div></li>
+                    </ol>
+                </div>
             </div>
         </section>
 
@@ -103,6 +96,5 @@
     <script src="js/komponen/navbar.js"></script>
     <script src="js/komponen/footer.js"></script>
     <script src="js/script.js"></script>
-    <script src="js/pendaftaran.js"></script>
 </body>
 </html>
