@@ -1,173 +1,151 @@
-# 🤖 SIROBOT — Website UKM Robotika
+# 🤖 SIROBOT — UKM Robotika POLIJE
 
-<p align="center">
-  <img src="assets/images/LogoSirobot.svg" alt="SIROBOT Logo" width="350">
-</p>
+\<p align="center">   \<strong>Official Website of UKM Robotika Politeknik Negeri Jember\</strong>   \<br />   \<em>Innovating Technology, Building the Future.\</em> \</p>
 
-<h3 align="center">Official Website of UKM Robotika</h3>
-
-<p align="center">
-  Website resmi UKM Robotika sebagai pusat informasi, dokumentasi kegiatan, edukasi, dan pengelolaan informasi organisasi.
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Project-Website-blue?style=for-the-badge">
-  <img src="https://img.shields.io/badge/Status-Development-orange?style=for-the-badge">
-  <img src="https://img.shields.io/badge/License-Proprietary-red?style=for-the-badge">
-</p>
+\<p align="center">   \<img src="[https://img.shields.io/badge/Project-SIROBOT-00BFFF?style=for-the-badge](https://img.shields.io/badge/Project-SIROBOT-00BFFF?style=for-the-badge)" alt="SIROBOT" />   \<img src="[https://img.shields.io/badge/Organization-UKM%20Robotika-blue?style=for-the-badge](https://img.shields.io/badge/Organization-UKM%20Robotika-blue?style=for-the-badge)" alt="UKM Robotika" />   \<img src="[https://img.shields.io/badge/Status-Development-orange?style=for-the-badge](https://img.shields.io/badge/Status-Development-orange?style=for-the-badge)" alt="Development" /> \</p>
 
 ---
 
-## 📌 Tentang Proyek
+## 📖 Tentang SIROBOT
 
-**SIROBOT Website** merupakan platform digital yang dikembangkan untuk mendukung kebutuhan informasi dan publikasi Unit Kegiatan Mahasiswa (UKM) Robotika.
+**SIROBOT** merupakan proyek pengembangan website untuk Unit Kegiatan Mahasiswa (UKM) Robotika Politeknik Negeri Jember.
 
-Website ini dirancang sebagai media informasi yang memudahkan mahasiswa dan masyarakat dalam mengenal organisasi, mengetahui kegiatan, mengakses materi edukasi, serta memperoleh informasi pendaftaran anggota baru.
+Website ini dikembangkan sebagai media informasi dan representasi digital organisasi untuk memperkenalkan UKM Robotika, aktivitas, pengembangan teknologi, serta berbagai kegiatan yang berkaitan dengan dunia robotika.
 
-### 🎯 Tujuan Pengembangan
+Melalui SIROBOT, diharapkan informasi organisasi dapat disampaikan secara lebih modern, interaktif, informatif, dan mudah diakses.
 
-- Meningkatkan aksesibilitas informasi organisasi.
-- Menyediakan pusat dokumentasi kegiatan dan prestasi.
-- Memfasilitasi publikasi berita dan informasi terbaru.
-- Menyediakan repositori modul edukasi dan diklat.
-- Mempermudah proses informasi dan pendaftaran anggota baru.
+## 🎯 Tujuan Pengembangan
 
----
+- Membangun identitas digital UKM Robotika POLIJE.
+- Menyediakan media informasi mengenai organisasi dan kegiatannya.
+- Memperkenalkan bidang teknologi dan pengembangan robotika.
+- Meningkatkan aksesibilitas informasi bagi mahasiswa dan masyarakat.
+- Mengembangkan platform digital yang dapat terus diperbarui.
 
 ## ✨ Fitur Utama
 
-| Fitur | Deskripsi |
-|---|---|
-| 🏠 Homepage | Halaman utama dan informasi organisasi. |
-| 👥 Tentang Kami | Profil, visi, misi, dan struktur organisasi. |
-| 📰 Berita | Publikasi kegiatan dan informasi terbaru. |
-| 🏆 Prestasi | Dokumentasi pencapaian dan kompetisi. |
-| 📚 Modul Edukasi | Repositori materi dan modul pembelajaran. |
-| 📩 Pendaftaran | Informasi persyaratan dan alur pendaftaran. |
-| 📞 Kontak | Informasi komunikasi dan media sosial. |
-| ⚙️ Dashboard | Antarmuka pengelolaan informasi pengurus. |
+Beberapa bagian utama yang dikembangkan dalam SIROBOT:
 
----
+- **Homepage** — Halaman utama sebagai representasi digital UKM Robotika.
+- **About Organization** — Informasi mengenai profil dan identitas organisasi.
+- **Activities & Programs** — Informasi kegiatan dan program kerja.
+- **Robotics Showcase** — Media untuk memperkenalkan proyek dan inovasi robotika.
+- **Organization Information** — Informasi kepengurusan dan struktur organisasi.
+- **Responsive Interface** — Tampilan yang menyesuaikan berbagai ukuran perangkat.
 
-## 🛠️ Teknologi yang Digunakan
+*Catatan: Daftar fitur dapat disesuaikan dengan implementasi aktual website.*
 
-Teknologi yang digunakan dalam pengembangan website:
+## 🛠️ Teknologi
 
-- **HTML5** — Struktur halaman website.
-- **CSS3** — Styling dan responsive layout.
-- **JavaScript** — Interaksi dan fungsionalitas website.
-- **Git & GitHub** — Version control dan kolaborasi tim.
+Teknologi yang digunakan dalam pengembangan proyek:
 
----
+| Teknologi  | Kegunaan                     |
+| ---------- | ---------------------------- |
+| HTML5      | Struktur halaman website     |
+| CSS3       | Styling dan layout antarmuka |
+| JavaScript | Interaktivitas website       |
+| Git        | Version control              |
+| GitHub     | Repository dan kolaborasi    |
+
+## 📂 Struktur Repository
+
+Struktur direktori mengikuti implementasi aktual proyek. Gambaran umum:
+
+```text
+sirobot-ukmrobotika-polije/
+│
+├── assets/
+│   ├── images/
+│   ├── icons/
+│   └── fonts/
+│
+├── components/
+│   └── ...
+│
+├── css/
+│   └── ...
+│
+├── js/
+│   └── ...
+│
+├── index.html
+├── README.md
+└── ...
+```
 
 ## 🚀 Instalasi dan Menjalankan Proyek
 
 ### 1. Clone Repository
 
 ```bash
-git clone https://github.com/niccowibowo/SIROBOT-WDA.git
+git clone https://github.com/niccowibowo/sirobot-ukmrobotika-polije.git
 ```
 
 ### 2. Masuk ke Direktori
 
 ```bash
-cd SIROBOT
+cd sirobot-ukmrobotika-polije
 ```
 
-### 3. Buka Proyek
+### 3. Jalankan Website
 
-Buka folder proyek menggunakan Visual Studio Code.
+Buka file `index.html` menggunakan browser atau gunakan ekstensi Live Server pada Visual Studio Code.
 
-```bash
-code .
-```
+## 🌿 Branch Management
 
-### 4. Jalankan Website
+Repository menggunakan branch untuk memisahkan proses pengembangan dan kebutuhan maintenance.
 
-Gunakan ekstensi **Live Server** pada Visual Studio Code, kemudian buka file `index.html` melalui Live Server.
-
----
-
-## 🔄 Panduan Kolaborasi Git
-
-Proyek ini menggunakan GitHub sebagai media kolaborasi dan pengelolaan versi kode.
-
-### Mengambil Perubahan Terbaru
-
-```bash
-git pull origin main
-```
-
-### Membuat Branch Baru
-
-```bash
-git checkout -b nama-branch
-```
-
-### Menambahkan Perubahan
-
-```bash
-git add .
-git commit -m "deskripsi perubahan"
-git push origin nama-branch
-```
+| Branch        | Fungsi                                   |
+| ------------- | ---------------------------------------- |
+| `development` | Pengembangan fitur dan perubahan website |
+| `maintenance` | Pemeliharaan dan halaman maintenance     |
 
 ### Berpindah Branch
 
 ```bash
-git checkout main
+git switch development
 ```
 
-**Ketentuan kolaborasi:**
+```bash
+git switch maintenance
+```
 
-1. Selalu lakukan `git pull` sebelum mulai mengerjakan proyek.
-2. Gunakan branch masing-masing untuk pengembangan fitur.
-3. Gunakan commit message yang jelas dan deskriptif.
-4. Lakukan pemeriksaan kode sebelum menggabungkan perubahan.
-5. Hindari mengubah file yang sedang dikerjakan anggota lain tanpa koordinasi.
+### Mengirim Perubahan
 
----
+```bash
+git add .
+git commit -m "feat: update website"
+git push origin development
+```
 
-## 📖 Dokumentasi Pengembangan
+## 🤝 Kontribusi
 
-Dokumentasi proyek mencakup:
+Kontribusi dan pengembangan lebih lanjut sangat terbuka untuk mendukung kemajuan SIROBOT.
 
-- Struktur dan komponen halaman.
-- Panduan penggunaan CSS dan JavaScript.
-- Dokumentasi fitur website.
-- Panduan pengelolaan aset visual.
-- Alur kerja Git dan GitHub.
-- Panduan pengembangan dan pemeliharaan website.
+Alur kontribusi:
 
----
+1. Fork repository.
+2. Buat branch baru untuk perubahan.
+3. Lakukan pengembangan atau perbaikan.
+4. Commit perubahan dengan pesan yang jelas.
+5. Ajukan Pull Request.
 
-## 👨‍💻 Tim Pengembang
+## 👥 Organization
 
-**Development Team — UKM Robotika SIROBOT**
+**UKM Robotika Politeknik Negeri Jember**
 
-| Peran | Tanggung Jawab |
-|---|---|
-| Project Manager | Koordinasi dan pengelolaan proyek |
-| UI/UX Designer | Perancangan antarmuka dan pengalaman pengguna |
-| Frontend Developer | Implementasi desain ke dalam website |
-| Backend Developer | Pengembangan sistem dan pengelolaan data |
+Wadah pengembangan minat, kreativitas, dan inovasi mahasiswa dalam bidang robotika, teknologi, serta rekayasa.
 
-*Tambahkan nama anggota sesuai pembagian tugas tim.*
+## 📌 Repository
+
+GitHub: [https://github.com/niccowibowo/sirobot-ukmrobotika-polije](https://github.com/niccowibowo/sirobot-ukmrobotika-polije)
 
 ---
 
-## 🔐 Hak Cipta dan Lisensi
-
-© 2026 UKM Robotika SIROBOT. All Rights Reserved.
-
-Seluruh kode sumber, aset visual, ilustrasi, desain antarmuka, dan elemen digital dalam proyek ini merupakan bagian dari pengembangan website UKM Robotika.
-
-Dilarang menyalin, memperbanyak, mendistribusikan, atau menggunakan kembali aset dan materi proyek untuk kepentingan lain tanpa izin dari pihak yang berwenang.
-
----
-
-<p align="center">
-  <b>SIROBOT — Innovate, Create, and Collaborate.</b>
-  <br>
-  Built with dedication by the SIROBOT Development Team.
-</p>
+\<p align="center">
+&#x20; \<strong>SIROBOT — UKM Robotika POLIJE\</strong>
+&#x20; \<br />
+&#x20; \<em>Innovating Technology, Building the Future.\</em>
+&#x20; \<br />\<br />
+&#x20; Made with ❤️ by SIROBOT Development Team
+\</p>
