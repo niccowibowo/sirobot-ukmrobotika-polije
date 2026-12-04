@@ -1,3 +1,7 @@
+/* admin-sidebar.css : MENU SAMPING halaman pengurus
+   JS pembuat: js/komponen/admin-menu.js
+*/
+
 .sidebar {
     position: fixed; top: var(--tinggi-header); left: 0; bottom: 0; z-index: 55; width: var(--lebar-sidebar);
     display: flex; flex-direction: column; background: var(--kartu); border-right: 1px solid var(--garis);

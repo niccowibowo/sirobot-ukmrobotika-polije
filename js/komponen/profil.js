@@ -1,3 +1,7 @@
+/* profil.js : logika halaman PROFIL pengurus (profile.html)
+   Bagian : tabel "Konten saya" + filter, tab, dropdown pengguna, pencarian, unggah foto profil.
+   Gaya   : css/profil.css */
+
 (function () {
   'use strict';
 
@@ -102,6 +106,7 @@
 const profileTrigger = document.getElementById("profileTrigger");
 const profileDropdown = document.getElementById("profileDropdown");
 
+// ===== Dropdown profil (versi kedua) =====
 function openDropdown() {
     profileDropdown.hidden = false;
     profileTrigger.classList.add("active");
@@ -145,6 +150,7 @@ const statusText = document.getElementById('statusText');
 
 let selectedFile = null;
 
+// ===== Foto profil: pilih file, pratinjau, unggah =====
 // 1. Handle file selection & instant preview
 avatarInput.addEventListener('change', (event) => {
   const file = event.target.files[0];

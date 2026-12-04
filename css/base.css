@@ -1,3 +1,7 @@
+/* base.css : DASAR semua halaman publik: warna & ukuran (:root), reset, tombol, pill filter, judul halaman
+   Dimuat paling awal di semua halaman publik
+*/
+
 
 /*Token warna & ukuran*/
 :root {
@@ -161,11 +165,36 @@ main select:focus {
 /*Pesan kosong hasil filter*/
 .kosong {
   grid-column: 1 / -1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
   text-align: center;
-  color: var(--muted);
+  width: 100%;
+  box-sizing: border-box;
   padding: 40px 20px;
+  gap: 16px;
+  color: var(--muted);
   background: var(--bg-soft);
   border-radius: var(--radius);
+}
+.kosong img {
+  width: 180px;
+  height: 140px;
+  object-fit: contain;
+  display: block;
+  background: transparent;
+}
+.kosong h3 {
+  font-size: 18px;
+  font-weight: 700;
+  color: var(--navy);
+  margin: 0 0 8px;
+}
+.kosong p {
+  font-size: 14px;
+  margin: 0;
+  color: #777;
 }
 [hidden] {
   display: none !important;

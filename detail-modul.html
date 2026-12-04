@@ -1,4 +1,11 @@
 <!DOCTYPE html>
+<!-- =====================================================
+     detail-modul.html : Detail satu modul + pratinjau PDF, diisi dari ?id= di URL
+     CSS    : base, navbar, footer, detail-modul, animasi, cursor
+     JS     : komponen/*.js, script.js, data.js, detail-modul.js
+     Menuju : modul.html, berkas PDF di assets/modul/
+     Elemen berawalan dm- diisi oleh js/detail-modul.js.
+     ===================================================== -->
 <html lang="id">
 <head>
     <meta charset="UTF-8">
@@ -21,6 +28,7 @@
     <header data-komponen="navbar" data-aktif="modul"></header>
  
     <main>
+        <!-- Info modul + tombol unduh/lihat: diisi js/detail-modul.js -->
         <section class="detail-modul">
             <figure class="sampul">
                 <img id="dm-gambar" src="" alt="">
@@ -44,6 +52,7 @@
             </article>
         </section>
  
+        <!-- Pratinjau PDF -->
         <section class="pratinjau">
             <h2 class="garis-merah">Pratinjau PDF</h2>
             <object id="dm-objek" type="application/pdf">

@@ -1,3 +1,10 @@
+/* berita.js : halaman BERITA (berita.html)
+   Fungsi : membuat kartu "Sorotan utama" dan "Daftar berita" dari js/data.js,
+            lalu menyaring daftar lewat filter waktu/kategori di URL (?waktu=&kategori=).
+   Butuh  : js/data.js (BERITA, SOROTAN_ID) dan js/urut-berita.js (waktuBerita, tglBerita).
+   Menuju : detail-berita.html?id=... (tiap kartu).
+   Catatan: "berita copy.js" adalah salinan lama, tidak dipakai halaman mana pun. */
+
 (function () {
   'use strict';
   var seksi = document.querySelector('.daftar-berita');
@@ -63,12 +70,13 @@
     if (!ada && !kosong) {
       kosong = document.createElement('div');
       kosong.className = 'kosong';
-      kosong.innerHTML =
-        '<div style="display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:40px 20px;gap:16px;width:100%;box-sizing:border-box;">' +
-          '<img src="assets/ilustrasi/No result.svg" alt="empty" style="width:180px;height:140px;object-fit:contain;background:transparent;">' +
-          '<div><h3 style="font-size:18px;font-weight:700;margin:0 0 8px;">Berita tidak ditemukan</h3>' +
-          '<p style="font-size:14px;margin:0;color:#777;">Coba kata kunci atau kategori lain.</p></div>' +
-        '</div>';
+      kosong.innerHTML = `
+        <img src="assets/ilustrasi/No result.svg" alt="empty">
+        <div>
+          <h3>Berita tidak ditemukan</h3>
+          <p>Coba kata kunci atau kategori lain.</p>
+        </div>
+      `;
       seksi.appendChild(kosong);
     } else if (ada && kosong) {
       kosong.remove();

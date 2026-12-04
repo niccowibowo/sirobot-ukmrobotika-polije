@@ -1,4 +1,10 @@
 <!DOCTYPE html>
+<!-- =====================================================
+     kelola-modul.html : Kelola Modul Diklat (filter + tabel + form unggah)
+     CSS    : admin-base, admin-header, admin-sidebar, notifikasi, kelola, kelola-modul
+     JS     : komponen/admin-header.js, komponen/admin-menu.js, script.js, js/admin.js (belum ada di repo)
+     Menuju : dashboard.html, hapus-konfirmasi.html
+     ===================================================== -->
 <html lang="id">
 <head>
     <meta charset="UTF-8">
@@ -21,6 +27,7 @@
     <nav class="sidebar" data-komponen="admin-menu" data-aktif="kelola-modul"></nav>
 
     <main class="admin-main">
+        <!-- Judul halaman -->
         <header class="kepala">
             <div>
                 <h1>Kelola Modul Diklat</h1>
@@ -28,6 +35,7 @@
             </div>
             <a href="#form-modul" class="btn btn-merah">+ Unggah Modul</a>
         </header>
+        <!-- Filter & pencarian modul -->
         <form class="filter-bar" data-saring="#tabel-modul" data-kosong="#kosong-modul" role="search" action="#">
             <div class="field lebar"><label for="cari-modul">Cari modul</label><input type="search" id="cari-modul" placeholder="Ketik judul modul"></div>
             <div class="field"><label for="f-kategori">Kategori</label><select id="f-kategori" name="f-kategori"><option value="">Semua kategori</option><option>Pemula</option><option>Menengah</option><option>Lanjutan</option></select></div>
@@ -46,6 +54,7 @@
         </table></div>
         <div class="kosong-tabel" id="kosong-modul" data-kosong hidden><strong>Modul tidak ditemukan</strong>Coba ubah kata kunci atau filter.</div>
 
+        <!-- Form unggah modul baru -->
         <section class="panel form-panel" id="form-modul">
             <h2>Unggah Modul</h2>
             <form data-simpan action="#" method="post" novalidate>

@@ -1,4 +1,10 @@
 <!DOCTYPE html>
+<!-- =====================================================
+     pendaftaran.html : Pendaftaran anggota (Google Form), syarat, kontak & peta
+     CSS    : base, navbar, footer, pendaftaran, cursor
+     JS     : komponen/*.js, script.js
+     Menuju : Google Form (tombol Daftar), Google Maps (iframe)
+     ===================================================== -->
 <html lang="id">
 <head>
     <meta charset="UTF-8">
@@ -20,11 +26,13 @@
     <header data-komponen="navbar" data-aktif=""></header>
 
     <main>
+        <!-- Judul halaman -->
         <section class="judul-halaman">
             <h1>Bergabung dengan <span class="sorot">IR64 POLIJE</span></h1>
             <p>Daftarkan dirimu dan mulai berkarya di dunia robotika.</p>
         </section>
 
+        <!-- Syarat pendaftaran -->
         <section class="syarat">
             <h2 class="garis-merah">Syarat Pendaftaran</h2>
             <ul>
@@ -69,6 +77,7 @@
             </div>
         </section>
 
+        <!-- Kontak & lokasi (peta Google Maps) -->
         <section class="kontak" id="kontak">
             <h2 class="garis-merah">Kontak &amp; Lokasi</h2>
             <address>

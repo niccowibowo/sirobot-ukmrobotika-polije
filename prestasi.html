@@ -1,4 +1,10 @@
 <!DOCTYPE html>
+<!-- =====================================================
+     prestasi.html : Daftar Prestasi (filter tingkat)
+     CSS    : base, navbar, footer, prestasi, animasi, cursor
+     JS     : komponen/*.js, script.js, data.js, urut-berita.js, prestasi.js
+     Menuju : detail-berita.html?id=...
+     ===================================================== -->
 <html lang="id">
 <head>
     <meta charset="UTF-8">
@@ -21,11 +27,13 @@
     <header data-komponen="navbar" data-aktif="berita"></header>
 
     <main>
+        <!-- Judul halaman -->
         <section class="judul-halaman">
             <h1>Berita<span class="sorot">Prestasi</span></h1>
             <p>Capaian UKM Robotika IR64 POLIJE dalam berbagai kompetisi.</p>
         </section>
 
+        <!-- Filter tingkat + kartu prestasi -->
         <section class="prestasi-daftar">
             <nav aria-label="Filter tingkat">
                 <ul class="pill-list">

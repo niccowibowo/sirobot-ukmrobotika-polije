@@ -1,3 +1,7 @@
+/* footer.js : membuat FOOTER di semua halaman publik
+   Target : <footer data-komponen="footer"></footer>
+   Isi    : kontak/sosmed diatur di objek KONTAK di bawah (YouTube, Instagram, Email, WhatsApp). */
+
 
 /* Gaya: css/footer.css */
 (function ()  {

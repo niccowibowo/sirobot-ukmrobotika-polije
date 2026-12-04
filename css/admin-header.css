@@ -1,3 +1,7 @@
+/* admin-header.css : HEADER halaman pengurus (logo, pencarian, avatar & menu akun, tombol buka menu)
+   JS pembuat: js/komponen/admin-header.js
+*/
+
 .admin-header {
     position: fixed; top: 0; left: 0; right: 0; z-index: 60; height: var(--tinggi-header);
     display: flex; align-items: center; gap: 20px; padding: 0 28px;

@@ -1,3 +1,7 @@
+/* pendaftaran.css : halaman PENDAFTARAN (syarat, kartu Google Form, alur, kontak)
+   Halaman: pendaftaran.html
+*/
+
 .syarat, .kontak {
     width: 100%;
     max-width: var(--maxw);

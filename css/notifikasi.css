@@ -1,3 +1,7 @@
+/* notifikasi.css : toast & dialog konfirmasi hapus
+   JS: window.UI.toast / konfirmasiHapus di js/script.js
+*/
+
 /* */
 .toast-wrap {
   position: fixed;

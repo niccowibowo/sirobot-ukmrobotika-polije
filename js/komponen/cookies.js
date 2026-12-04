@@ -1,3 +1,8 @@
+/* cookies.js : banner persetujuan cookies
+   Fungsi : memuat css/cookies.css + banner (cookies.html), lalu menyimpan pilihan pengguna
+            di cookie "cookie_consent" supaya banner tidak muncul lagi.
+   Dipakai: halaman publik (index.html, berita.html). */
+
 
 (function () {
     'use strict';

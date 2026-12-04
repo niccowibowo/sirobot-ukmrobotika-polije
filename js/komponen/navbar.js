@@ -1,3 +1,8 @@
+/* navbar.js : membuat NAVBAR (desktop) dan SIDEBAR (mobile) di semua halaman publik
+   Target : <header data-komponen="navbar" data-aktif="..."></header>
+   Menu   : diatur di array MENU di bawah; data-aktif menandai menu yang sedang dibuka.
+   Gaya   : css/navbar.css */
+
 
 (function () {
   'use strict';
@@ -5,9 +10,9 @@
   var wadah = document.querySelector('[data-komponen="navbar"]');
   if (!wadah) return;
 
-  // =========================================
+  //
   // KONFIGURASI NAVIGASI
-  // =========================================
+  //
 
   var MENU = [
     { id: 'beranda', teks: 'Beranda', href: 'index.html' },
@@ -19,9 +24,9 @@
 
   var aktif = wadah.getAttribute('data-aktif') || '';
 
-  // =========================================
+  //
   // NAVBAR DESKTOP
-  // =========================================
+  //
 
   var li = MENU.map(function (m) {
     var on = m.id === aktif;
@@ -54,9 +59,9 @@
   var navbar = document.getElementById('navbar');
   var toggle = document.getElementById('toggle');
 
-  // =========================================
+  //
   // MEMBUAT MOBILE SIDEBAR
-  // =========================================
+  //
 
   var overlay = document.createElement('div');
   overlay.className = 'mobile-sidebar-overlay';
@@ -104,9 +109,9 @@
 
   var closeBtn = sidebar.querySelector('.mobile-sidebar-close');
 
-  // =========================================
+  //
   // FUNGSI BUKA SIDEBAR
-  // =========================================
+  //
 
   function bukaSidebar() {
     sidebar.classList.add('active');
@@ -123,9 +128,9 @@
     closeBtn.focus();
   }
 
-  // =========================================
+  //
   // FUNGSI TUTUP SIDEBAR
-  // =========================================
+  //
 
   function tutupSidebar() {
     sidebar.classList.remove('active');
@@ -140,9 +145,9 @@
     sidebar.setAttribute('aria-hidden', 'true');
   }
 
-  // =========================================
+  //
   // EVENT LISTENER
-  // =========================================
+  //
 
   // Tombol hamburger
   toggle.addEventListener('click', function () {

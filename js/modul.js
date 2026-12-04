@@ -1,6 +1,6 @@
-/*   modul.js buat halaman MODUL
+/* modul.js buat halaman MODUL
    Kartu + pilihan Kategori & Tahun dibuat dari js/data.js (MODUL), jadi selalu sinkron dengan halaman detail.
-  */
+*/
 (function () {
   'use strict';
   var form = document.querySelector('.modul-filter');
@@ -36,7 +36,9 @@
     });
   }
   function unik(arr) {
-    return arr.filter(function (v, i) { return v !== '' && v != null && !(typeof v === 'number' && isNaN(v)) && arr.indexOf(v) === i; });
+    return arr.filter(function (v, i) {
+      return v !== '' && v != null && !(typeof v === 'number' && isNaN(v)) && arr.indexOf(v) === i;
+    });
   }
   isiPilihan(form.elements.kategori, unik(MODUL.map(function (m) { return m.kategori; })).sort());
   isiPilihan(form.elements.tahun, unik(MODUL.map(tahunDari)).sort(function (a, b) { return b - a; }));
@@ -94,13 +96,13 @@
     if (!ada && !kosong) {
       kosong = document.createElement('div');
       kosong.className = 'kosong';
-      kosong.style.gridColumn = '1 / -1';
-      kosong.innerHTML =
-        '<div style="display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;width:100%;box-sizing:border-box;padding:40px 20px;gap:16px;">' +
-          '<img src="assets/ilustrasi/No result.svg" alt="" style="width:180px;height:140px;object-fit:contain;display:block;background:transparent;">' +
-          '<div><h3 style="font-size:18px;font-weight:700;margin:0 0 8px;">Modul tidak ditemukan</h3>' +
-          '<p style="font-size:14px;color:#777;margin:0;">Tidak ada modul yang cocok dengan filter. Coba ubah kata kunci atau filter.</p></div>' +
-        '</div>';
+      kosong.innerHTML = `
+        <img src="assets/ilustrasi/No result.svg" alt="">
+        <div>
+          <h3>Modul tidak ditemukan</h3>
+          <p>Tidak ada modul yang cocok dengan filter. Coba ubah kata kunci atau filter.</p>
+        </div>
+      `;
       wadah.appendChild(kosong);
     } else if (ada && kosong) {
       kosong.remove();

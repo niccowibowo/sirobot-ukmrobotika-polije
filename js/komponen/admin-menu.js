@@ -1,3 +1,9 @@
+/* admin-menu.js : membuat MENU SAMPING (sidebar) halaman pengurus
+   Target : <nav class="sidebar" data-komponen="admin-menu" data-aktif="..."></nav>
+   Menu   : daftar tautan di array MENU, ikon di objek IKON.
+   Menuju : dashboard.html, kelola-berita.html, kelola-modul.html, kelola-persuratan.html.
+   Gaya   : css/admin-sidebar.css */
+
 (function () {
   'use strict';
   var wadah = document.querySelector('[data-komponen="admin-menu"]');

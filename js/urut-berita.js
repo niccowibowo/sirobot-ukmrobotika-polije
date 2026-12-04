@@ -1,3 +1,8 @@
+/* urut-berita.js : mengurutkan BERITA (terbaru dulu) + fungsi bantu tanggal
+   Butuh  : js/data.js, harus dimuat SETELAH data.js dan SEBELUM beranda.js/berita.js/prestasi.js.
+   Sedia  : window.tglBerita(b)   -> tanggal berita jadi objek Date
+            window.waktuBerita(b) -> "sekarang" (tahun ini & lalu) atau "dahulu". */
+
 (function () {
   'use strict';
   if (typeof BERITA === 'undefined') return;

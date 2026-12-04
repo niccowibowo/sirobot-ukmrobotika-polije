@@ -1,3 +1,8 @@
+/* admin-base.css : dasar semua halaman PENGURUS (warna, tema gelap, pencarian, menu akun)
+   Dimuat    : dashboard, kelola-*, hapus-konfirmasi (urutan pertama)
+   Berpasangan: admin-header.css, admin-sidebar.css, notifikasi.css
+*/
+
 :root {
     --merah: #ff383c;
     --merah-tua: #e12a30;

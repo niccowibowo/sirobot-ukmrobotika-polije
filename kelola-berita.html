@@ -1,4 +1,10 @@
 <!DOCTYPE html>
+<!-- =====================================================
+     kelola-berita.html : Kelola Berita & Prestasi (tab form + tabel)
+     CSS    : admin-base, admin-header, admin-sidebar, notifikasi, kelola, kelola-berita
+     JS     : komponen/admin-header.js, komponen/admin-menu.js, script.js, js/admin.js (belum ada di repo)
+     Menuju : dashboard.html, hapus-konfirmasi.html
+     ===================================================== -->
 <html lang="id">
 <head>
     <meta charset="UTF-8">
@@ -21,6 +27,7 @@
     <nav class="sidebar" data-komponen="admin-menu" data-aktif="kelola-berita"></nav>
 
     <main class="admin-main">
+        <!-- Judul halaman + tab Berita / Prestasi -->
         <header class="kepala">
             <div>
                 <h1>Kelola Berita &amp; Prestasi</h1>
@@ -32,6 +39,7 @@
             <a href="#prestasi">Prestasi</a>
         </nav>
 
+        <!-- TAB BERITA: form tambah + tabel daftar -->
         <section id="berita" data-tab="berita">
             <section class="panel form-panel" id="form-berita">
                 <h2>Tambah Berita</h2>
@@ -58,6 +66,7 @@
             </table></div>
         </section>
 
+        <!-- TAB PRESTASI: form tambah + tabel daftar -->
         <section id="prestasi" data-tab="prestasi">
             <section class="panel form-panel" id="form-prestasi">
                 <h2>Tambah Prestasi</h2>

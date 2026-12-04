@@ -1,3 +1,7 @@
+/* prestasi.css : halaman PRESTASI (kartu 3 kolom, nomor halaman)
+   Halaman: prestasi.html; kartu dibuat js/prestasi.js
+*/
+
 .prestasi-daftar { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; padding-top: 16px; }
 .prestasi-daftar > nav { grid-column: 1 / -1; }
 .prestasi-daftar > nav .pill-list { justify-content: center; }

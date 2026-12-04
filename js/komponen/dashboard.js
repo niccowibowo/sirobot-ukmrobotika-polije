@@ -1,3 +1,6 @@
+/* dashboard.js : interaksi halaman pengurus versi lama (menu, tema, pencarian, dropdown profil)
+   Bagian : 1) menu samping  2) tema terang/gelap (localStorage "tema")  3) pencarian  4) dropdown profil. */
+
 // 1. Tombol buka/tutup menu samping
 const header = document.querySelector('header');
 const tombolMenu = document.createElement('button');
@@ -74,6 +77,7 @@ inputCari.addEventListener('input', function () {
 const profileTrigger = document.getElementById("profileTrigger");
 const profileDropdown = document.getElementById("profileDropdown");
 
+// ---------- Dropdown profil ----------
 function toggleDropdown() {
     const isOpen = !profileDropdown.hidden;
 

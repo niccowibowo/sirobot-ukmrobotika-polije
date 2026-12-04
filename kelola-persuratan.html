@@ -1,4 +1,10 @@
 <!DOCTYPE html>
+<!-- =====================================================
+     kelola-persuratan.html : Kelola Persuratan (catat surat + cari surat)
+     CSS    : admin-base, admin-header, admin-sidebar, notifikasi, kelola, kelola-persuratan
+     JS     : komponen/admin-header.js, komponen/admin-menu.js, script.js, js/admin.js (belum ada di repo)
+     Menuju : dashboard.html, hapus-konfirmasi.html
+     ===================================================== -->
 <html lang="id">
 <head>
     <meta charset="UTF-8">
@@ -21,6 +27,7 @@
     <nav class="sidebar" data-komponen="admin-menu" data-aktif="kelola-persuratan"></nav>
 
     <main class="admin-main">
+        <!-- Judul halaman + tab Catat / Cari -->
         <header class="kepala">
             <div>
                 <h1>Kelola Persuratan</h1>
@@ -32,6 +39,7 @@
             <a href="#cari">Cari Surat</a>
         </nav>
 
+        <!-- TAB CATAT SURAT: form -->
         <section id="catat" data-tab="catat" class="panel form-panel">
             <h2>Catat Surat</h2>
             <form data-simpan action="#" method="post" novalidate>
@@ -46,6 +54,7 @@
             </form>
         </section>
 
+        <!-- TAB CARI SURAT: filter + tabel -->
         <section id="cari" data-tab="cari">
             <form class="filter-bar" data-saring="#tabel-surat" data-kosong="#kosong-surat" role="search" action="#">
                 <div class="field lebar"><label for="cari-surat">Kata kunci</label><input type="search" id="cari-surat" placeholder="Nomor atau perihal"></div>

@@ -1,3 +1,8 @@
+/* admin-header.js : membuat HEADER halaman pengurus (logo, pencarian cepat, menu akun)
+   Target : <header class="admin-header" data-komponen="admin-header"></header>
+   Butuh  : window.SIROBOT_AUTH (js/auth) untuk nama & email; bila belum ada dipakai nama "Pengurus".
+   Gaya   : css/admin-header.css */
+
 (function () {
   'use strict';
   var wadah = document.querySelector('[data-komponen="admin-header"]');

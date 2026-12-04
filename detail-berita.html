@@ -1,4 +1,11 @@
 <!DOCTYPE html>
+<!-- =====================================================
+     detail-berita.html : Detail satu berita, diisi dari ?id= di URL
+     CSS    : base, navbar, footer, detail-berita, animasi, cursor
+     JS     : komponen/*.js, script.js, data.js, detail-berita.js
+     Menuju : berita.html, index.html
+     Elemen berawalan db- (db-judul, db-isi, dst.) diisi oleh js/detail-berita.js.
+     ===================================================== -->
 <html lang="id">
 <head>
     <meta charset="UTF-8">
@@ -21,6 +28,7 @@
     <header data-komponen="navbar" data-aktif="berita"></header>
 
     <main>
+        <!-- Isi berita: diisi js/detail-berita.js dari js/data.js -->
         <section class="detail-berita">
             <article>
                 <nav class="breadcrumb" aria-label="Breadcrumb"><a href="index.html">Beranda</a> <span>/</span> <a href="berita.html" id="db-krumb">Kegiatan</a> <span>/</span> <span aria-current="page">Detail Berita</span></nav>

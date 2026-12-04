@@ -1,3 +1,7 @@
+/* kelola-persuratan.css : tambahan khusus halaman kelola-persuratan.html
+   Dimuat setelah kelola.css
+*/
+
 .page-kelola-persuratan .filter-bar {
   background: var(--kartu);
   border: 1px solid var(--garis);

@@ -1,4 +1,10 @@
 <!DOCTYPE html>
+<!-- =====================================================
+     dashboard.html : Dashboard pengurus (ringkasan konten)
+     CSS    : admin-base, admin-header, admin-sidebar, notifikasi, dashboard.css (di repo bernama css/Dashboard.css)
+     JS     : komponen/admin-header.js, komponen/admin-menu.js, script.js, js/admin.js (belum ada di repo)
+     Menuju : kelola-berita, kelola-modul, kelola-persuratan (lewat menu samping)
+     ===================================================== -->
 <html lang="id">
 <head>
     <meta charset="UTF-8">
@@ -21,12 +27,14 @@
     <nav class="sidebar" data-komponen="admin-menu" data-aktif="dashboard"></nav>
 
     <main class="admin-main">
+        <!-- Banner sapaan -->
         <section class="banner">
             <p class="label">SELAMAT DATANG KEMBALI</p>
             <h1>Halo, <span data-nama>Pengurus</span>!<br>Kelola konten website UKM Robotika di sini.</h1>
             <a href="kelola-berita.html#form-berita" class="btn btn-hitam">+ Tambah Berita</a>
         </section>
 
+        <!-- Ringkasan jumlah konten -->
         <section class="ringkasan">
             <header>
                 <h2>Ringkasan Konten</h2>
@@ -58,6 +66,7 @@
         </section>
 
         <div class="dua-kolom">
+            <!-- Daftar yang perlu ditindaklanjuti -->
             <section class="tindak-lanjut">
                 <h2>Perlu Tindak Lanjut</h2>
                 <ul>
@@ -66,6 +75,7 @@
                     <li><span>1 berita masih berstatus draft</span><a href="kelola-berita.html">Terbitkan</a></li>
                 </ul>
             </section>
+            <!-- Aktivitas terbaru -->
             <section class="aktivitas">
                 <h2>Aktivitas Terbaru</h2>
                 <ul>

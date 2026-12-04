@@ -1,3 +1,8 @@
+/* script.js : fungsi UMUM yang dimuat di hampir semua halaman (publik & pengurus)
+   Isi    : tombol kembali ke atas, notifikasi toast, dialog konfirmasi hapus.
+   Dipakai: window.UI.toast(...) dan window.UI.konfirmasiHapus(...) oleh halaman lain.
+   Gaya   : css/base.css (tombol .ke-atas) dan css/notifikasi.css (toast & dialog). */
+
 (function () {
   'use strict';
   var body = document.body;
