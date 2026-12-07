@@ -6,13 +6,16 @@
      Menuju : detail-modul.html?id=...
      ===================================================== -->
 <html lang="id">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Modul Pembelajaran | SIROBOT UKM Robotika IR64 POLIJE</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
     <link rel="stylesheet" href="css/base.css">
     <link rel="stylesheet" href="css/navbar.css">
     <link rel="stylesheet" href="css/footer.css">
@@ -24,10 +27,11 @@
     <link rel="icon" type="image/png" href="assets/images/LogoSB.svg">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
 </head>
+
 <body>
     <!-- Navbar: dibuat oleh js/komponen/navbar.js -->
     <header data-komponen="navbar" data-aktif="modul"></header>
- 
+
     <main>
         <!-- Hero -->
         <section class="modul-hero">
@@ -37,12 +41,12 @@
                 <p>Di sini kita belajar beberapa cara kerja suatu IC robot, dari Arduino hingga ke Jetson Nano.</p>
             </div>
         </section>
- 
+
         <!-- Daftar modul -->
         <section class="modul-daftar">
             <h2 class="garis-merah">Modul Pembelajaran</h2>
             <p>Yuk pelajari modul dari IR 64 Robotics</p>
- 
+
             <form class="modul-filter" action="#" method="get">
                 <ul class="pill-list" aria-label="Waktu">
                     <li><a href="modul.html" class="aktif" data-waktu="semua">Semua</a></li>
@@ -66,20 +70,20 @@
                     <input type="search" id="cari-modul" name="cari" placeholder="Cari modul disini...">
                 </p>
             </form>
- 
+
             <!-- kartu modul dibuat oleh js/modul.js dari js/data.js -->
- 
+
         </section>
     </main>
- 
+
     <!-- Footer: dibuat oleh js/komponen/footer.js -->
     <footer data-komponen="footer"></footer>
- 
+
     <script src="js/komponen/navbar.js"></script>
     <script src="js/komponen/footer.js"></script>
     <script src="js/script.js"></script>
     <script src="js/data.js"></script>
     <script src="js/modul.js"></script>
 </body>
+
 </html>
- 

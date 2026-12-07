@@ -14,6 +14,7 @@
   width: min(380px, calc(100% - 40px));
   pointer-events: none;
 }
+
 .toast {
   pointer-events: auto;
   display: flex;
@@ -28,9 +29,11 @@
   box-shadow: 0 8px 28px rgba(0, 0, 0, 0.14);
   animation: toast-masuk 0.25s ease-out;
 }
+
 .toast.error {
   border-left-color: var(--merah);
 }
+
 .toast-ikon {
   flex: none;
   width: 28px;
@@ -43,30 +46,37 @@
   font-weight: 800;
   font-size: 14px;
 }
+
 .toast.error .toast-ikon {
   background: var(--merah);
 }
+
 .toast strong {
   display: block;
   font-size: 14px;
 }
-.toast div > span {
+
+.toast div>span {
   font-size: 13px;
   color: var(--abu);
 }
+
 .toast.keluar {
   animation: toast-keluar 0.25s ease-in forwards;
 }
+
 @keyframes toast-masuk {
   from {
     opacity: 0;
     transform: translateX(30px);
   }
+
   to {
     opacity: 1;
     transform: none;
   }
 }
+
 @keyframes toast-keluar {
   to {
     opacity: 0;
@@ -84,10 +94,12 @@ dialog.dialog-hapus {
   box-shadow: 0 24px 64px rgba(0, 0, 0, 0.3);
   margin: auto;
 }
+
 dialog.dialog-hapus::backdrop {
   background: rgba(26, 28, 43, 0.45);
   backdrop-filter: blur(2px);
 }
+
 .dialog-ikon {
   display: grid;
   place-items: center;
@@ -100,20 +112,24 @@ dialog.dialog-hapus::backdrop {
   font-size: 22px;
   font-weight: 800;
 }
+
 dialog.dialog-hapus h2 {
   font-size: 20px;
   margin-bottom: 6px;
 }
+
 dialog.dialog-hapus p {
   color: var(--abu);
   font-size: 14px;
 }
+
 .dialog-aksi {
   display: flex;
   justify-content: flex-end;
   gap: 10px;
   margin-top: 24px;
 }
+
 .dialog-aksi button {
   padding: 10px 20px;
   font: 600 13px "Plus Jakarta Sans", sans-serif;
@@ -121,15 +137,18 @@ dialog.dialog-hapus p {
   cursor: pointer;
   border: 1px solid var(--garis);
 }
+
 .tombol-batal {
   background: var(--kartu);
   color: var(--teks);
 }
+
 .tombol-hapus {
   background: var(--merah);
   color: #fff;
   border-color: var(--merah) !important;
 }
+
 .tombol-hapus:hover {
   background: var(--merah-tua);
 }

@@ -7,13 +7,16 @@
      Elemen berawalan db- (db-judul, db-isi, dst.) diisi oleh js/detail-berita.js.
      ===================================================== -->
 <html lang="id">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Detail Berita | SIROBOT UKM Robotika IR64 POLIJE</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
     <link rel="stylesheet" href="css/base.css">
     <link rel="stylesheet" href="css/navbar.css">
     <link rel="stylesheet" href="css/footer.css">
@@ -21,8 +24,9 @@
     <link rel="stylesheet" href="css/animasi.css">
     <link rel="stylesheet" href="css/cursor.css">
     <script src="js/komponen/cursor.js" defer></script>
-        <link rel="icon" type="image/png" href="assets/images/LogoSB.svg">
+    <link rel="icon" type="image/png" href="assets/images/LogoSB.svg">
 </head>
+
 <body>
     <!-- Navbar: dibuat oleh js/komponen/navbar.js -->
     <header data-komponen="navbar" data-aktif="berita"></header>
@@ -31,7 +35,9 @@
         <!-- Isi berita: diisi js/detail-berita.js dari js/data.js -->
         <section class="detail-berita">
             <article>
-                <nav class="breadcrumb" aria-label="Breadcrumb"><a href="index.html">Beranda</a> <span>/</span> <a href="berita.html" id="db-krumb">Kegiatan</a> <span>/</span> <span aria-current="page">Detail Berita</span></nav>
+                <nav class="breadcrumb" aria-label="Breadcrumb"><a href="index.html">Beranda</a> <span>/</span> <a
+                        href="berita.html" id="db-krumb">Kegiatan</a> <span>/</span> <span aria-current="page">Detail
+                        Berita</span></nav>
                 <h1 id="db-judul">[Judul Berita]</h1>
                 <p class="meta" id="db-meta"></p>
                 <figure>
@@ -56,4 +62,5 @@
     <script src="js/data.js"></script>
     <script src="js/detail-berita.js"></script>
 </body>
+
 </html>

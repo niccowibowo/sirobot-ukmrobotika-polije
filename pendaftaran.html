@@ -6,21 +6,26 @@
      Menuju : Google Form (tombol Daftar), Google Maps (iframe)
      ===================================================== -->
 <html lang="id">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Pendaftaran &amp; Kontak | SIROBOT UKM Robotika IR64 POLIJE</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
     <link rel="stylesheet" href="css/base.css">
     <link rel="stylesheet" href="css/navbar.css">
     <link rel="stylesheet" href="css/footer.css">
     <link rel="stylesheet" href="css/pendaftaran.css">
+    <link rel="stylesheet" href="css/animasi.css">
     <link rel="stylesheet" href="css/cursor.css">
     <script src="js/komponen/cursor.js" defer></script>
     <link rel="icon" type="image/png" href="assets/images/LogoSB.svg">
 </head>
+
 <body>
     <!-- Navbar: dibuat oleh js/komponen/navbar.js -->
     <header data-komponen="navbar" data-aktif=""></header>
@@ -42,7 +47,7 @@
             </ul>
         </section>
 
-<!-- PENDAFTARAN: lewat Google Form (ganti href tombol dengan link formulir Anda) -->
+        <!-- PENDAFTARAN: lewat Google Form (ganti href tombol dengan link formulir Anda) -->
         <section class="daftar-cta" id="daftar">
             <div class="daftar-kartu">
                 <div class="daftar-info">
@@ -58,9 +63,12 @@
                     </ul>
                     <p class="daftar-aksi">
                         <!-- dengan link Google Form -->
-                        <a href="https://docs.google.com/forms/d/e/1FAIpQLSctXTAThLHUwM3hzFxpHp908sRK5aXB1XNTvqaEmditJHonLg/viewform?usp=publish-editor" class="btn-daftar" target="_blank" rel="noopener">
+                        <a href="https://docs.google.com/forms/d/e/1FAIpQLSctXTAThLHUwM3hzFxpHp908sRK5aXB1XNTvqaEmditJHonLg/viewform?usp=publish-editor"
+                            class="btn-daftar" target="_blank" rel="noopener">
                             Isi Formulir Pendaftaran
-                            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+                            <svg viewBox="0 0 24 24" aria-hidden="true">
+                                <path d="M5 12h14M13 6l6 6-6 6" />
+                            </svg>
                         </a>
                     </p>
                     <p class="daftar-catatan">Formulir terbuka di tab baru.</p>
@@ -68,10 +76,20 @@
                 <div class="langkah-panel">
                     <h3>Alur pendaftaran</h3>
                     <ol class="langkah">
-                        <li><div><strong>Klik tombol pendaftaran</strong><span>Formulir Google Form terbuka di tab baru.</span></div></li>
-                        <li><div><strong>Isi data diri</strong><span>Lengkapi semua kolom dengan benar.</span></div></li>
-                        <li><div><strong>Kirim formulir</strong><span>Pastikan nomor WhatsApp aktif.</span></div></li>
-                        <li><div><strong>Tunggu konfirmasi</strong><span>Tunggu Informasi Lebih Lanjut dari pengurus.</span></div></li>
+                        <li>
+                            <div><strong>Klik tombol pendaftaran</strong><span>Formulir Google Form terbuka di tab
+                                    baru.</span></div>
+                        </li>
+                        <li>
+                            <div><strong>Isi data diri</strong><span>Lengkapi semua kolom dengan benar.</span></div>
+                        </li>
+                        <li>
+                            <div><strong>Kirim formulir</strong><span>Pastikan nomor WhatsApp aktif.</span></div>
+                        </li>
+                        <li>
+                            <div><strong>Tunggu konfirmasi</strong><span>Tunggu Informasi Lebih Lanjut dari
+                                    pengurus.</span></div>
+                        </li>
                     </ol>
                 </div>
             </div>
@@ -83,18 +101,15 @@
             <address>
                 <p><strong>WhatsApp</strong><a href="https://wa.me/6285732444518">[+62 857-3244-4518]</a></p>
                 <p><strong>Instagram</strong><a href="https://www.instagram.com/ir64.polije/">@ir64.polije</a></p>
-                <p><strong>Email</strong><a href="https://mail.google.com/mail/u/0/#search/ukm.robotika%40polije.ac.id?compose=new">ukm.robotika@polije.ac.id</a></p>
-                <p><strong>Lokasi Sekretariat</strong><span>Jl. Mastrip No.3/80, Lingkungan Panji, Sumbersari, Kec. Sumbersari, Kabupaten Jember, Jawa Timur 68121, Indonesia</span></p>
+                <p><strong>Email</strong><a
+                        href="https://mail.google.com/mail/u/0/#search/ukm.robotika%40polije.ac.id?compose=new">ukm.robotika@polije.ac.id</a>
+                </p>
+                <p><strong>Lokasi Sekretariat</strong><span>Jl. Mastrip No.3/80, Lingkungan Panji, Sumbersari, Kec.
+                        Sumbersari, Kabupaten Jember, Jawa Timur 68121, Indonesia</span></p>
             </address>
             <!-- ISI: ganti src dengan tautan embed Google Maps -->
-            <iframe
-            src="https://maps.google.com/maps?q=UKM%20ROBOTIKA%20POLIJE&output=embed"
-            width="100%"
-            height="400"
-            style="border:0;"
-            allowfullscreen=""
-            loading="lazy"
-            referrerpolicy="no-referrer-when-downgrade">
+            <iframe src="https://maps.google.com/maps?q=UKM%20ROBOTIKA%20POLIJE&output=embed" width="100%" height="400"
+                style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade">
             </iframe>
         </section>
     </main>
@@ -106,4 +121,5 @@
     <script src="js/komponen/footer.js"></script>
     <script src="js/script.js"></script>
 </body>
+
 </html>
